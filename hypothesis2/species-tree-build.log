@@ -1,0 +1,41 @@
+TREE-QMC version 4.1.5
+COMMAND: ./TREE-QMC/build/tree-qmc --hybrid --bootstrap --root STRCA,TINMA -i avian_uce_trees_3679.tre -o treeqmc-hybrid.tre 
+
+SETTINGS:
+input file: avian_uce_trees_3679.tre
+output file: treeqmc-hybrid.tre
+target root placement: TINMA STRCA
+weighting mode: hybrid
+support min: 0
+support max: 100
+support default: 0
+normalization for artifical taxa mode: n2
+execution mode: efficient
+random seed for refinement: 12345
+random seed for max-cut: 1
+max-cut heuristic iteration limit: 10
+
+LOGGING:
+Reading input
+Found
+    3679 trees
+    48 taxa
+    0 polytomies across all trees
+Constructing species tree
+At most 91 subproblems:
+    0 subproblems computed.
+   10 subproblems computed.
+   20 subproblems computed.
+   30 subproblems computed.
+   40 subproblems computed.
+   50 subproblems computed.
+   60 subproblems computed.
+   70 subproblems computed.
+   80 subproblems computed.
+   90 subproblems computed.
+   91 subproblems computed.
+Rooting species tree at STRCA,TINMA
+Printing output tree/network:
+((STRCA,TINMA),((((((((((((GEOFO,TAEGU),CORBR),MANVI),ACACH),(MELUN,NESNO)),FALPE),CARCR),(((((HALLE,HALAL),CATAU),TYTAL),((((MERNU,PICPU),BUCRH),APAVI),LEPDI)),COLST)),(((((((PYGAD,APTFO),FULGL),(((EGRGA,PELCR),NIPNI),PHACA)),GAVST),(EURHE,PHALE)),((CHAPE,CALAN),CAPCA)),((OPHHO,CHAVO),BALRE))),(((PTEGU,MESUN),COLLI),((CHLUN,TAUER),CUCCA))),(PODCR,PHORU)),((GALGA,MELGA),ANAPL)));
+Writing species tree
+Execution time: 31secs

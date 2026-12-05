@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/tree-qmc.dir/external/toms743/toms743.cpp.o"
+  "CMakeFiles/tree-qmc.dir/external/toms743/toms743.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/charmat.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/charmat.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/graph.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/graph.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/instance.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/instance.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/network.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/network.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/network_node.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/network_node.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/rlib_dirs.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/rlib_dirs.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/species_tree.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/species_tree.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/taxa.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/taxa.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/tqmc.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/tqmc.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/tree.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/tree.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/tree_node.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/tree_node.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/tree_of_blobs.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/tree_of_blobs.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/tree_s.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/tree_s.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/tree_w.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/tree_w.cpp.o.d"
+  "CMakeFiles/tree-qmc.dir/src/utility.cpp.o"
+  "CMakeFiles/tree-qmc.dir/src/utility.cpp.o.d"
+  "tree-qmc"
+  "tree-qmc.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/tree-qmc.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

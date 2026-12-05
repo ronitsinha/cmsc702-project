@@ -1,0 +1,4 @@
+/fs/classhomes/ronit/TREE-QMC/build/CMakeFiles/build_mqlib.dir
+/fs/classhomes/ronit/TREE-QMC/build/CMakeFiles/tree-qmc.dir
+/fs/classhomes/ronit/TREE-QMC/build/CMakeFiles/edit_cache.dir
+/fs/classhomes/ronit/TREE-QMC/build/CMakeFiles/rebuild_cache.dir
