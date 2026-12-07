@@ -1,1 +1,6 @@
 /.venv/
+__pycache__/
+/runs/
+/data/dryad/
+/TREE-QMC/build-local/
+/hypothesis1/build/
