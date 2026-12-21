@@ -40,6 +40,8 @@ def main():
             # Publish the output only after ASTRAL has scored the tree successfully.
             with TemporaryDirectory(prefix=".astral-", dir=args.output.parent) as staging:
                 scored_tree = Path(staging) / "scored.tre"
+                # In ASTRAL -t 3, NewickWriter writes the localPP node data
+                # before the parent distance, as in )0.95:0.12.
                 subprocess.run(
                     [
                         java, "-jar", str(Path(runtime) / ASTRAL_JAR),

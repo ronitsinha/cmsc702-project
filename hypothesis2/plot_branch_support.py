@@ -25,20 +25,22 @@ def index_localpp(tree, cuts):
         side = {tip.name for tip in clade.get_terminals()}
         other = taxa - side
         if min(len(side), len(other)) < 2:
+            # Skip the root and trivial splits with just one taxon on a side.
             continue
 
         key = split_key(side, other)
-        if key not in cuts:
-            raise ValueError("The ASTRAL tree contains an internal split absent from the recursion CSV")
+        assert key in cuts, (
+            "The ASTRAL tree contains an internal split absent from the TREE-QMC recursion CSV"
+        )
         score = clade.confidence
         if score is None:
             # A bifurcating root can represent the same split on two edges;
             # ASTRAL may label just one of them.
             continue
-        if not 0 <= score <= 1:
-            raise ValueError(f"Invalid localPP for subproblem {cuts[key]['ID']}: {score}")
-        if key in scores and scores[key] != score:
-            raise ValueError(f"Conflicting localPP values for subproblem {cuts[key]['ID']}")
+        assert 0 <= score <= 1, f"Invalid localPP for subproblem {cuts[key]['ID']}: {score}"
+        assert key not in scores or scores[key] == score, (
+            f"Conflicting localPP values for subproblem {cuts[key]['ID']}"
+        )
         scores[key] = score
 
     missing = cuts.keys() - scores.keys()
@@ -48,6 +50,7 @@ def index_localpp(tree, cuts):
     return scores
 
 
+# https://en.wikipedia.org/wiki/Kendall_rank_correlation_coefficient#Tau-b
 def kendall_tau_b(x, y):
     concordant = discordant = x_ties = y_ties = 0
     for (x1, y1), (x2, y2) in combinations(zip(x, y), 2):
@@ -116,7 +119,7 @@ def main():
             raise ValueError("Expected QSUPP values between 0 and 1")
         plot_support(ids, depths, [localpp[key] for key in ordered], qsupp,
                      tree.count_terminals(), args.output)
-    except (OSError, ValueError, KeyError, NewickError, ImportError) as error:
+    except (OSError, ValueError, KeyError, NewickError, ImportError, AssertionError) as error:
         parser.exit(1, f"{parser.prog}: {error}\n")
 
     writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
